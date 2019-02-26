@@ -1,1 +1,1 @@
-![谢谢赞助](map/711551160045_.pic_hd.jpg)
+![谢谢赞助](https://github.com/kevinzhou2015/map/blob/img/711551160045_.pic_hd.jpg)
